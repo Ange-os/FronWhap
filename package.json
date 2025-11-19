@@ -1,0 +1,16 @@
+{
+    "name": "whatsapp-api-frontend",
+    "version": "1.0.0",
+    "description": "Frontend para WhatsApp API",
+    "main": "public/index.html",
+    "scripts": {
+        "start": "npx http-server public -p 8080 -o",
+        "dev": "npx http-server public -p 8080 -o -c-1"
+    },
+    "keywords": ["whatsapp", "frontend", "dashboard"],
+    "author": "Tu Nombre",
+    "license": "MIT",
+    "devDependencies": {
+        "http-server": "^14.1.1"
+    }
+}
